@@ -1,0 +1,11 @@
+<library path="rrg_planner">
+  <class name="rrg_planner/RRGPlanner"
+         type="rrg_planner::RRGPlanner"
+         base_class_type="nav2_core::GlobalPlanner">
+    <description>
+      Rapidly-exploring Random Graph (RRG) global planner plugin for Nav2.
+      Builds a probabilistically complete graph over free space and returns
+      the shortest path via Dijkstra's algorithm.
+    </description>
+  </class>
+</library>
